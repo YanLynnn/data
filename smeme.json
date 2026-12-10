@@ -2,11 +2,18 @@
   {
     "Name": "YannRzy",
     "NomorBot": ["6285126817800", "6285126990389", "6285956337454"],
-    "Access": true
+    "Access": true,
+    "PesanTolak": [
+      "Nomor {nomor} belum terdaftar.",
+      "Hubungi owner untuk beli akses."
+    ]
   },
   {
     "Name": "",
     "NomorBot": [],
-    "Access": true
+    "Access": true,
+    "PesanTolak": [
+    "Nomor {nomor} belum terdaftar.",
+    "Hubungi owner untuk beli akses."
   }
 ]
