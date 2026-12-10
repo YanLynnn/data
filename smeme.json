@@ -11,9 +11,6 @@
   {
     "Name": "",
     "NomorBot": [],
-    "Access": true,
-    "PesanTolak": [
-    "Nomor {nomor} belum terdaftar.",
-    "Hubungi owner untuk beli akses."
+    "Access": true
   }
 ]
