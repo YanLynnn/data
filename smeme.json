@@ -1,5 +1,12 @@
 [
-    {
+  {
+    "Name": "VSR Raynold",
+    "NomorBot": [
+      "6285137207552"
+    ],
+    "Access": true
+  },
+  {
     "Name": "Ajam",
     "NomorBot": [
       "6285882579996"
